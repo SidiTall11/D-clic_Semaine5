@@ -1,0 +1,21 @@
+name: redacteur_app
+description: Application de gestion des rédacteurs (exercice sqflite)
+publish_to: "none"
+version: 1.0.0+1
+environment:
+  sdk: ">=2.18.0 <3.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  sqflite: ^2.4.2
+  path: ^1.8.3
+  path_provider: ^2.0.15
+  sqflite_common_ffi: ^2.3.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
